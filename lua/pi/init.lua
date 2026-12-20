@@ -34,7 +34,8 @@ local config = {
 		"ServerAliveInterval=15",
 		"-o",
 		"ServerAliveCountMax=3",
-		"tunnel-llamacpp",
+		-- ssh config tunnel
+		"tunnel-host",
 	},
 	-- "confirm": open word-diff preview window before applying edits/insertions.
 	-- "direct": apply edits/insertions immediately without confirmation prompt.
