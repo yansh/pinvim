@@ -2,7 +2,7 @@
      width="200"
      style="border-radius: 15px;">
 
-A Neovim plugin for working with Pi from your editor.
+A Neovim plugin for working with Pi from Neovim.
 
 Features include:
 
