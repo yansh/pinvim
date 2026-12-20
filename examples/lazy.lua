@@ -11,7 +11,7 @@
 
 return {
 	{
-		"yansh/pi.nvim",
+		"yansh/pinvim",
 		config = function()
 			local pi = require("pi")
 
