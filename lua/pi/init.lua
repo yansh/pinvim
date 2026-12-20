@@ -1311,6 +1311,4 @@ if not vim.g.loaded_pi_tunnel_lifecycle then
 	})
 end
 
--- No automatic connection on module load. The first Pi request asks
--- for confirmation if the persistent tunnel is not connected.
 return M

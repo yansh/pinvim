@@ -11,7 +11,7 @@
 
 return {
 	{
-		"YOUR_GITHUB_USERNAME/pi.nvim",
+		"yansh/pi.nvim",
 		config = function()
 			local pi = require("pi")
 
