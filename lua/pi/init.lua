@@ -79,7 +79,11 @@ local function valid_win(win)
 end
 
 local function trim(s)
-	return (s or ""):gsub("^%s+", ""):gsub("%s+$", "")
+	if type(s) ~= "string" then
+		return ""
+	end
+
+	return s:gsub("^%s+", ""):gsub("%s+$", "")
 end
 
 local function close_timer(timer)
