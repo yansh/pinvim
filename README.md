@@ -2,7 +2,7 @@
      width="200"
      style="border-radius: 15px;">
 
-A Neovim plugin for working with Pi from Neovim.
+A Neovim plugin for working with the Pi Coding Agent from Neovim.
 
 Features include:
 
